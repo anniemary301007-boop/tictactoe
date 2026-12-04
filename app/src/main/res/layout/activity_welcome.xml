@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101827">
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#101827"
+    android:paddingTop="55dp"
+    android:padding="20dp">
+
+    <!-- GAME TITLE -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TIC TAC TOE"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#00E5FF"
+        android:letterSpacing="0.08"
+        android:shadowColor="#00E5FF"
+        android:shadowRadius="12"
+        android:layout_marginTop="25dp"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="THE ULTIMATE X vs O BATTLE"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="#AAB8C8"
+        android:letterSpacing="0.12"
+        android:layout_marginBottom="40dp"/>
+
+    <!-- PLAYER DETAILS -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ENTER PLAYER DETAILS"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- PLAYER X -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PLAYER X"
+        android:textColor="#00E5FF"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/etPlayerX"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:hint="Enter Player X Name"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/bg_player_x"
+        android:elevation="6dp"
+        android:backgroundTint="@null"
+        android:textColorHint="#AAB8C8"
+        android:singleLine="true"
+        android:padding="14dp"
+        android:inputType="textPersonName"
+        android:layout_marginBottom="25dp"/>
+
+    <!-- PLAYER O -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PLAYER O"
+        android:textColor="#FF4081"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/etPlayerO"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:hint="Enter Player O Name"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#AAB8C8"
+        android:background="@drawable/bg_player_o"
+        android:elevation="6dp"
+        android:backgroundTint="@null"
+        android:singleLine="true"
+        android:padding="14dp"
+        android:inputType="textPersonName"
+        android:layout_marginBottom="35dp"/>
+
+    <!-- START GAME -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnPlay"
+        android:layout_width="240dp"
+        android:layout_height="60dp"
+        android:background="@drawable/bg_3d_button"
+        android:backgroundTint="@null"
+        android:elevation="10dp"
+        android:stateListAnimator="@null"
+        android:text="START GAME"
+        android:textColor="#00E5FF"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+
+    <!-- MATCH HISTORY -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnHistory"
+        android:layout_width="240dp"
+        android:layout_height="60dp"
+        android:background="@drawable/bg_3d_button"
+        android:backgroundTint="@null"
+        android:elevation="10dp"
+        android:stateListAnimator="@null"
+        android:text="MATCH HISTORY"
+        android:textColor="#00E5FF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginTop="18dp"/>
+
+    <!-- FOOTER -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CHALLENGE YOUR FRIEND"
+        android:textSize="12sp"
+        android:textColor="#667D96"
+        android:letterSpacing="0.10"
+        android:layout_marginTop="35dp"/>
+
+</LinearLayout>
+</ScrollView>

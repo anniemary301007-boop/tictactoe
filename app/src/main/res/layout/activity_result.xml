@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#101827"
+    android:padding="25dp">
+
+    <!-- GAME OVER -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="GAME OVER"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#00E5FF"
+        android:letterSpacing="0.15"
+        android:shadowColor="#00E5FF"
+        android:shadowRadius="8"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- TROPHY -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🏆"
+        android:textSize="85sp"
+        android:shadowColor="#FFD700"
+        android:shadowRadius="12"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- RESULT TITLE -->
+    <TextView
+        android:id="@+id/tvResultTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="WINNER!"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:textColor="#00E5FF"
+        android:shadowColor="#00E5FF"
+        android:shadowRadius="12"
+        android:layout_marginBottom="18dp"/>
+
+    <!-- WINNER NAME -->
+    <TextView
+        android:id="@+id/tvWinnerName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Player X"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:padding="15dp"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- RESULT MESSAGE -->
+    <TextView
+        android:id="@+id/tvResultMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Congratulations!"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#AAB8C8"
+        android:gravity="center"
+        android:layout_marginBottom="45dp"/>
+
+    <!-- PLAY AGAIN -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnPlayAgain"
+        android:layout_width="240dp"
+        android:layout_height="60dp"
+        android:text="PLAY AGAIN"
+        android:textColor="#00E5FF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="@drawable/bg_3d_button"
+        android:backgroundTint="@null"
+        android:elevation="10dp"
+        android:stateListAnimator="@null"/>
+
+    <!-- HOME -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnHome"
+        android:layout_width="240dp"
+        android:layout_height="60dp"
+        android:text="HOME"
+        android:textColor="#00E5FF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="@drawable/bg_3d_button"
+        android:backgroundTint="@null"
+        android:elevation="10dp"
+        android:stateListAnimator="@null"
+        android:layout_marginTop="18dp"/>
+
+</LinearLayout>

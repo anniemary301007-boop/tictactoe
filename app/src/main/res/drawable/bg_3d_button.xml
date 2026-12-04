@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Bottom 3D shadow layer -->
+    <item android:top="6dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#07111F"/>
+            <corners android:radius="16dp"/>
+        </shape>
+    </item>
+
+    <!-- Main button layer -->
+    <item android:bottom="5dp">
+        <shape android:shape="rectangle">
+
+            <gradient
+                android:startColor="#45627F"
+                android:centerColor="#263F5B"
+                android:endColor="#14263B"
+                android:angle="270"/>
+
+            <corners android:radius="16dp"/>
+
+            <stroke
+                android:width="2dp"
+                android:color="#00E5FF"/>
+
+        </shape>
+    </item>
+
+</layer-list>

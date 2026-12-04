@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#101827"
+    android:paddingTop="60dp"
+    android:padding="20dp">
+
+    <!-- TITLE -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="MATCH HISTORY"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#00E5FF"
+        android:gravity="center"
+        android:layout_marginTop="75dp"
+        android:layout_marginBottom="25dp"/>
+
+    <!-- TOTAL MATCHES -->
+    <TextView
+        android:id="@+id/tvTotalMatches"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total Matches: 0"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:padding="12dp"/>
+
+    <!-- HISTORY TITLE -->
+    <TextView
+        android:id="@+id/tvHistory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Previous Matches"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#00E5FF"
+        android:padding="12dp"/>
+
+    <!-- HISTORY LIST -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/historyContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#101827"
+            android:padding="8dp"/>
+
+    </ScrollView>
+
+    <!-- CLEAR HISTORY BUTTON -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnClearHistory"
+        android:layout_width="220dp"
+        android:layout_height="55dp"
+        android:background="@drawable/bg_3d_button"
+        android:backgroundTint="@null"
+        android:elevation="10dp"
+        android:stateListAnimator="@null"
+        android:text="CLEAR HISTORY"
+        android:textColor="#00E5FF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="12dp"/>
+
+    <!-- BACK TO HOME BUTTON -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnBack"
+        android:layout_width="220dp"
+        android:layout_height="55dp"
+        android:background="@drawable/bg_3d_button"
+        android:backgroundTint="@null"
+        android:elevation="10dp"
+        android:stateListAnimator="@null"
+        android:text="BACK TO HOME"
+        android:textColor="#00E5FF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="50dp"/>
+
+</LinearLayout>

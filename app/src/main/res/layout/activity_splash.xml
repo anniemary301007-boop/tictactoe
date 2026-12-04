@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#101827"
+    android:padding="25dp">
+
+    <!-- APP TITLE -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="WELCOME TO"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginTop="55dp"
+        android:textColor="#AAB8C8"
+        android:letterSpacing="0.2"/>
+
+    <!-- GAME NAME -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TIC TAC TOE"
+        android:textSize="38sp"
+        android:textStyle="bold"
+        android:textColor="#00E5FF"
+        android:letterSpacing="0.08"
+        android:shadowColor="#00E5FF"
+        android:shadowRadius="15"
+        android:layout_marginTop="12dp"/>
+
+    <!-- SPLASH IMAGE -->
+    <ImageView
+        android:id="@+id/ivSplash"
+        android:layout_width="match_parent"
+        android:layout_height="280dp"
+
+        android:src="@drawable/img"
+        android:scaleType="fitCenter"
+        android:adjustViewBounds="true"
+        android:contentDescription="Tic Tac Toe Game Image"/>
+
+    <!-- SUBTITLE -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="THE ULTIMATE X vs O BATTLE"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#AAB8C8"
+        android:letterSpacing="0.10"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- DESCRIPTION -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Challenge your friend and become the champion!"
+        android:textSize="15sp"
+        android:textColor="#667D96"
+        android:gravity="center"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- PLAY BUTTON -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnEnter"
+        android:layout_width="240dp"
+        android:layout_height="65dp"
+        android:text="LET'S PLAY"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#00E5FF"
+        android:background="@drawable/bg_3d_button"
+        android:backgroundTint="@null"
+        android:elevation="10dp"
+        android:stateListAnimator="@null"/>
+
+    <!-- FOOTER -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="READY • SET • PLAY"
+        android:textSize="14sp"
+        android:textColor="#667D96"
+        android:layout_marginTop="20dp"
+        android:letterSpacing="0.15"/>
+
+</LinearLayout>
